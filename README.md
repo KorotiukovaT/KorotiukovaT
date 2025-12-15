@@ -1,99 +1,51 @@
 # Hi, I'm Tanya 👋  
-Cybersecurity & DevOps Engineer
+Cybersecurity & DevOps engineer
 
 ---
 
 ## 👩‍💻 About Me
+🎓 Cybersecurity student at **Lviv Polytechnic National University**  
+⚖️ Law student at **Ivan Franko National University of Lviv** (part-time)
 
-🎓 I am a **Cybersecurity student at Lviv Polytechnic National University**  
-⚖️ Also studying **Law at Ivan Franko National University of Lviv** (part-time)  
-
-🔐 My main interests:
+🔐 Interested in:
 - Cybersecurity & Information Security
 - DevOps & Infrastructure
-- Network administration
-- Security log analysis & automation with Python
+- Networking & automation with Python
 
-🚀 Currently:
-- Learning **DevOps fundamentals** (Linux, networking, deployment)
-- Working with **virtualized environments (VirtualBox, GNS3)**
-- Preparing real labs and mini-projects for production-like environments
+🚀 Currently learning DevOps basics and working with virtualized labs.
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Operating Systems**
-- Linux (Ubuntu, CentOS)
-- Windows
-
-**Networking**
-- TCP/IP, DNS, NAT, VLAN
-- iptables, routing, subnetting
-- VirtualBox, GNS3
-
-**DevOps & Tools**
-- Git / GitHub
-- Docker (learning)
-- Bash scripting
-- CI/CD basics (in progress)
-
-**Programming**
-- Python (automation, log analysis)
-- SQL (basic queries, databases)
-
-**Security**
-- Network security
-- Log analysis
-- Risk assessment
-- Access control & firewall rules
+**OS:** Linux, Windows  
+**Networking:** TCP/IP, DNS, NAT, VLAN, iptables, routing  
+**DevOps:** Git/GitHub, Docker (learning), Bash, CI/CD basics  
+**Programming:** Python, SQL  
+**Security:** Log analysis, firewalls, risk assessment
 
 ---
 
-## 📚 Academic & Practical Projects
-
-🔹 **Automation of Security Log Analysis with Python**  
-Bachelor thesis project focused on detecting suspicious activities  
-
-🔹 **Network Labs & Mash-up Tasks**
-- NAT & DNS configuration
-- Firewall rules
-- Traffic analysis
-- Virtual network troubleshooting
-
-🔹 **Information Security Risk Analysis**
-- Risk tables (CIA model)
-- Threat modeling for real companies
-- Security management documentation
+## 📚 Projects
+- **Security Log Analysis Automation (Python)** – bachelor thesis  
+- **Network Labs** – NAT, DNS, firewalls, troubleshooting  
+- **Information Security Risk Analysis** – CIA model, threat modeling
 
 ---
 
 ## 🌍 Languages
-
-- 🇺🇦 Ukrainian — Native  
-- 🇬🇧 English — B2+ (working on C1)  
-- 🇩🇪 German — A2 
-
----
-
-## 🎯 Career Goals
-
-💡 I aim to become:
-- **DevOps Engineer**
-- or a specialist combining **Cybersecurity + DevOps + Legal knowledge**
-
-I’m especially interested in roles where I can:
-- work with infrastructure and deployments
-- automate processes
-- understand systems deeply
+🇺🇦 Ukrainian (Native)  
+🇬🇧 English (B2+)  
+🇩🇪 German A2
 
 ---
 
-## 📫 Contact
+## 🎯 Goals
+DevOps / Application Engineer  
+Combining **Cybersecurity + DevOps + Legal knowledge**
 
-📧 Email: taniakorr@gmail.com  
+📧 taniakorr@gmail.com
 
 ---
 
 ⭐ *Always learning. Always improving.*
-****
