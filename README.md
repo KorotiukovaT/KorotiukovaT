@@ -1,4 +1,5 @@
 # 👋 Hi, I’m Tanya — a Cybersecurity and DevOps engineer.  
+<p><em>⭐ Always learning. Always improving.</em></p>
 
 🎓 I study Cybersecurity at Lviv Polytechnic National University.  
 ⚖️ I also study Law at Ivan Franko National University of Lviv (part-time).  
@@ -16,3 +17,4 @@
 
 🌍 English B2+. German A2.  
 📧 Contact: taniakorr@gmail.com
+
