@@ -1,51 +1,18 @@
-# Hi, I'm Tanya 👋  
-Cybersecurity & DevOps engineer
+👋 Hi, I’m Tanya — a Cybersecurity and DevOps engineer.  
 
----
+🎓 I study Cybersecurity at Lviv Polytechnic National University.  
+⚖️ I also study Law at Ivan Franko National University of Lviv (part-time).  
 
-## 👩‍💻 About Me
-🎓 Cybersecurity student at **Lviv Polytechnic National University**  
-⚖️ Law student at **Ivan Franko National University of Lviv** (part-time)
+💻 I work with Linux, networking (TCP/IP, DNS, NAT, firewalls), Git, Bash, Python, and SQL.  
+🐳 I am currently learning Docker and CI/CD.  
 
-🔐 Interested in:
-- Cybersecurity & Information Security
-- DevOps & Infrastructure
-- Networking & automation with Python
+🔐 My academic and practical projects focus on security log analysis automation with Python.  
+🌐 I also work with network labs, including NAT, DNS, and firewall configuration.   
+🛠️ Hands-on experience with virtual labs (VirtualBox, GNS3).
+📊 Background in information security risk assessment.  
 
-🚀 Currently learning DevOps basics and working with virtualized labs.
+🎯 Interested in DevOps roles focused on infrastructure, automation, and system security.
+🧩 I want to combine cybersecurity, infrastructure, and legal knowledge.  
 
----
-
-## 🛠️ Tech Stack
-
-**OS:** Linux, Windows  
-**Networking:** TCP/IP, DNS, NAT, VLAN, iptables, routing  
-**DevOps:** Git/GitHub, Docker (learning), Bash, CI/CD basics  
-**Programming:** Python, SQL  
-**Security:** Log analysis, firewalls, risk assessment
-
----
-
-## 📚 Projects
-- **Security Log Analysis Automation (Python)** – bachelor thesis  
-- **Network Labs** – NAT, DNS, firewalls, troubleshooting  
-- **Information Security Risk Analysis** – CIA model, threat modeling
-
----
-
-## 🌍 Languages
-🇺🇦 Ukrainian (Native)  
-🇬🇧 English (B2+)  
-🇩🇪 German A2
-
----
-
-## 🎯 Goals
-DevOps / Application Engineer  
-Combining **Cybersecurity + DevOps + Legal knowledge**
-
-📧 taniakorr@gmail.com
-
----
-
-⭐ *Always learning. Always improving.*
+🌍 English B2+. German A2.  
+📧 Contact: taniakorr@gmail.com
