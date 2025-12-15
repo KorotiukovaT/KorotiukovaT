@@ -1,4 +1,4 @@
-👋 Hi, I’m Tanya — a Cybersecurity and DevOps engineer.  
+# 👋 Hi, I’m Tanya — a Cybersecurity and DevOps engineer.  
 
 🎓 I study Cybersecurity at Lviv Polytechnic National University.  
 ⚖️ I also study Law at Ivan Franko National University of Lviv (part-time).  
